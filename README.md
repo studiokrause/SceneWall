@@ -4,7 +4,7 @@
 
 ### ⬇️ [Download the latest SceneWall](https://github.com/studiokrause/SceneWall/releases/latest)
 
-Free and open source (MIT) · Windows x64 · packaged for OBS 34 · English, German, Polish, Ukrainian, Italian, Spanish, French
+Free and open source (MIT) · Windows x64 · packaged for OBS 33 and 34 · English, German, Polish, Ukrainian, Italian, Spanish, French
 
 All of the functionality is taken from vMix: live thumbnails, tab groups with colors, collapsible scene bars, a wrapping (flex-like) layout, Program/Preview indicators and the surrounding mouse interactions. SceneWall adds only three things of its own:
 
@@ -51,6 +51,14 @@ Everything below mirrors vMix's source list. The three items marked **(added by 
 - **Scene headers** with white text on a configurable background color. Right-click a header to collapse the scene into a slim vertical bar; right-click again to expand it.
 - **Thumbnail frames** — every thumbnail is outlined with a thin 1px grey frame so scenes are visually separated. The active scene stands out with a thicker frame: red for the current Program scene, green for the current Preview scene in Studio Mode.
 - **Localization** — English, German, Polish, Ukrainian, Italian, Spanish and French. The default title of the **All** tab is translated too.
+
+## Changes in 1.8
+
+- New option **Left click sends to Preview** (Settings, off by default): in Studio Mode a left click cues the scene in Preview and a right click on the thumbnail opens a scene menu.
+- macOS build from source (`build-macos.sh`), not tested by the author.
+- Separate Windows archives for OBS 33 and OBS 34.
+
+Both features were contributed by [DorianVasco](https://github.com/DorianVasco).
 
 ## Changes in 1.7
 
@@ -99,35 +107,16 @@ SceneWall only shows scenes and switches between them. It does not control sourc
 
 ### Release archive
 
-`scene-wall-1.7-OBS34-Windows-x64.zip` contains this layout:
+Download the archive for your OBS version — the plugin folder layouts differ.
 
-```text
-README.md
-plugins/
-└── scene-wall/
-    ├── scene-wall.dll
-    └── data/
-        └── locale/*.ini
-```
+| OBS | Archive | Extract into | Plugin ends up in |
+| --- | --- | --- | --- |
+| 33 | `scene-wall-1.8-OBS33-Windows-x64.zip` | `C:\ProgramData\obs-studio\plugins\` | `scene-wall\bin\64bit\scene-wall.dll` |
+| 34 | `scene-wall-1.8-OBS34-Windows-x64.zip` | `C:\ProgramData\obs-studio\` | `plugins\scene-wall\scene-wall.dll` |
 
-Extract archive contents into OBS root:
-
-- Installed OBS: `C:\ProgramData\obs-studio\`
-- Portable OBS: `<portable>\`
-
-Resulting plugin path is `plugins/scene-wall/scene-wall.dll`, with locale files under `plugins/scene-wall/data/locale/`. This layout is the only one OBS 34 loads; `obs-plugins\64bit` and `SceneWall\bin\64bit` are legacy.
+Portable OBS 34: extract into the portable folder.
 
 Restart OBS Studio after installation.
-
-Manual copy, installed OBS:
-
-1. Copy `scene-wall.dll` to `C:\ProgramData\obs-studio\plugins\scene-wall\`
-2. Copy the `locale` folder to `C:\ProgramData\obs-studio\plugins\scene-wall\data\`
-
-Manual copy, portable OBS:
-
-1. Copy `scene-wall.dll` to `<portable>\plugins\scene-wall\`
-2. Copy the `locale` folder to `<portable>\plugins\scene-wall\data\`
 
 SceneWall uses only libraries shipped with OBS (`obs.dll`, `obs-frontend-api.dll`, Qt6).
 
@@ -156,7 +145,7 @@ The script clones the obs-studio headers at the tag matching your installed OBS 
 
 ## Version
 
-The current version is **1.7**.
+The current version is **1.8**.
 
 ## License
 

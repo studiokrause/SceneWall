@@ -48,8 +48,7 @@ SettingsDialog::SettingsDialog(QWidget *parent) : QDialog(parent)
     // Small hint under the checkbox so the right-click menu is discoverable.
     QLabel *clickToPreviewHint = new QLabel(obs_module_text("ClickToPreviewTip"), this);
     clickToPreviewHint->setWordWrap(true);
-    clickToPreviewHint->setStyleSheet("QLabel { color: palette(placeholder-text); font-size: 11px; "
-                                      "margin-left: 20px; }");
+    clickToPreviewHint->setStyleSheet("QLabel { font-size: 11px; margin-left: 20px; }");
     mainLayout->addWidget(clickToPreviewHint);
 
     QHBoxLayout *btnLayout = new QHBoxLayout();
