@@ -1184,6 +1184,16 @@ void SceneWallWidget::duplicateScene(obs_source_t *source)
 
 void SceneWallWidget::removeScene(obs_source_t *source)
 {
+    // Same rule as the OBS Scenes dock: a collection keeps at least one scene.
+    struct obs_frontend_source_list scenes = {};
+    obs_frontend_get_scenes(&scenes);
+    const size_t sceneCount = scenes.sources.num;
+    obs_frontend_source_list_free(&scenes);
+    if (sceneCount <= 1) {
+        QMessageBox::information(this, obs_module_text("Remove"), obs_module_text("FinalScene"));
+        return;
+    }
+
     const QString name = QString::fromUtf8(obs_source_get_name(source));
     const auto answer = QMessageBox::question(
         this, obs_module_text("Remove"),
