@@ -2,6 +2,10 @@
 
 **SceneWall is a port of vMix's source list to OBS Studio** — a dockable panel where every scene becomes a live thumbnail you can switch with a single click.
 
+### ⬇️ [Download the latest SceneWall](https://github.com/studiokrause/SceneWall/releases/latest)
+
+Free and open source (MIT) · Windows x64 · packaged for OBS 34 · English, German, Polish, Ukrainian, Italian, Spanish, French
+
 All of the functionality is taken from vMix: live thumbnails, tab groups with colors, collapsible scene bars, a wrapping (flex-like) layout, Program/Preview indicators and the surrounding mouse interactions. SceneWall adds only three things of its own:
 
 - **Size / Autosize** — a per-tab thumbnail size slider plus one-click Autosize
@@ -10,7 +14,8 @@ All of the functionality is taken from vMix: live thumbnails, tab groups with co
 
 ![SceneWall docked in OBS Studio](scenewall_screenshot.png)
 
-> **Note about the screenshot:** the middle toolbar that normally sits between the *Preview* and *Program* views is not visible here, because the author runs the companion plugin **[studio-no-transition-strip](https://github.com/studiokrause/studio-no-transition-strip)**, which moves OBS's transition strip (Transition button, T-bar and quick transitions) into a movable dock.
+> **Also in the screenshot:** [horizontal Controls, Scene Transitions and Studio Mode panels](https://github.com/studiokrause/obs-controls-and-transitions-panel)
+> and [Downstream Keyer with thumbnails](https://github.com/studiokrause/obs-dsk-with-thumbnails). The pictures in the scenes are generated demo material.
 
 ## What it is
 
